@@ -36,4 +36,4 @@ The Python stack includes Anomalib, PyTorch, TorchVision, Lightning, NumPy, pand
 
 The notebook sources are adapted from the supplied research copies. Personal absolute project paths were replaced with the repository working directory; stored cell outputs and execution counts were cleared to avoid publishing embedded photographs and local paths. In Experiment 20, a pasted CSV/results dump that followed the final print statement in a Python cell was removed from the public source because it was not executable Python. The experiment calculations were not redesigned.
 
-The research originals, datasets, photographs, model weights and generated result files are not included. This is a code archive, not a complete independently reproducible dataset release. The notebooks were checked for valid notebook structure and ordinary Python syntax but were not re-executed against the original data.
+The research originals, datasets, photographs, model weights and generated result files are not included. This is a code archive, not a complete independently reproducible dataset release.
